@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Crimson Pro", "Georgia", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  
+  --color-parchment: #F7F3F0;
+  --color-ink: #1A1A1A;
+  --color-muted: #8C867E;
+  --color-line: #D1CDC7;
+  --color-sidebar: #EFEDE9;
+}
+
+body {
+  background-color: var(--color-parchment);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.scripture-text {
+  font-family: var(--font-serif);
+  line-height: 1.8;
+}
+
+.ui-label {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-weight: 700;
+  color: var(--color-muted);
+}
+
+.editorial-header {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Custom underline for active nav */
+.nav-link-active {
+  border-bottom: 1.5px solid var(--color-ink);
+  padding-bottom: 2px;
+}
